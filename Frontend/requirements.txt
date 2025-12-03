@@ -1,0 +1,3 @@
+tailwindcss/vite
+axios
+lucide-react

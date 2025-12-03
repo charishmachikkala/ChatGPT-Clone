@@ -1,0 +1,8 @@
+FastAPI
+uvicorn
+google-genai
+dotenv
+python-multipart
+uuid
+sqlalchemy
+pymysql
